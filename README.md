@@ -61,6 +61,7 @@
 
 | Project | What it does | Tech |
 |---|---|---|
+| 🧮 [**ML From Scratch with NumPy**](https://github.com/afnan-46/ml-from-scratch-numpy) | Decision Tree, k-Means, PCA, LOF, Isolation Forest and DBSCAN in pure NumPy, with diagrams and tests against scikit-learn | Python · NumPy |
 | 🌐 [**TON_IoT Graph Features**](https://github.com/afnan-46/Group07_TONIoT_CSE475) | Tests whether *who talks to whom* on a network adds information that flow statistics alone miss | Python · ML · Graphs |
 | 🌫️ [**CSE477 · The Outlier Hunters**](https://github.com/afnan-46/cse477_group7_outlier_hunters) | Finds and explains outliers in the UCI Air Quality data with 5 detectors, clustering and classification | Python · Data Mining |
 | 💼 [**Employment Trajectories in Bangladesh**](https://github.com/afnan-46/Predictive-Modeling-of-Employment-Trajectories-in-Bangladesh) | Predicts employment outcomes from socio-demographic and skill-based features | Python · scikit-learn |

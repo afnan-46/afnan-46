@@ -20,12 +20,11 @@
 ### 📈 GitHub contributions
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=afnan-46&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/2F81F7/afnan-46" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=afnan-46&hide_border=true&theme=default" alt="GitHub streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=afnan-46&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=afnan-46&hide_border=true&theme=default" alt="GitHub streak" />
 </p>
 
 ---
